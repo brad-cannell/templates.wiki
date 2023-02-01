@@ -11,7 +11,7 @@ After you make changes to the package:
 * Run build checks. `devtools::check()`
 * Build package. `devtools::build()`
 
-[See R Notes](https://brad-cannell.github.io/r_notes/my-package-notes.html)
+[See R Notes on packages](https://brad-cannell.github.io/r_notes/my-package-notes.html)
 
 # QMD Notes
 
