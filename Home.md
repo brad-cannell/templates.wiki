@@ -9,7 +9,7 @@ After you make changes to the package:
 * Save.
 * Update documentation.`devtools::document()`
 * Run build checks. `devtools::check()`
-# Build package. `devtools::build()`
+* Build package. `devtools::build()`
 
 [See R Notes](https://brad-cannell.github.io/r_notes/my-package-notes.html)
 
