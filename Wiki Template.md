@@ -1,6 +1,6 @@
 This is a little bit of a "how to" guide for making Wikis on GitHub.
 
-## Page contents
+# Page contents
 
 -   [Example wikis](#example-wikis)
 -   [Cloning the wiki locally](#cloning-the-wiki-locally)
@@ -10,11 +10,11 @@ This is a little bit of a "how to" guide for making Wikis on GitHub.
 -   [Sidebars](#sidebars)
 -   [Footers](#footers)
 
-## Example wikis
+# Example wikis
 
 -   [R4Epi wiki](https://github.com/brad-cannell/r4epi/wiki)
 
-## Cloning the wiki locally
+# Cloning the wiki locally
 
 If we don't *need* to clone the wiki locally, then it we may not want to. Cloning it locally does give you some added functionality (e.g., more control over the sidebar, easier to add graphics, easier to track versions), but that additional functionality comes with some additional overhead to maintain (i.e., commit, push, pull).
 
@@ -38,7 +38,9 @@ To clone the wiki locally
 
     5.  Create a new R Project from an existing directory. It isn't necessary to make it an R Project, but I think that makes it easier to work with and it doesn't hurt anything.
 
-## Wiki headings
+[Top](#top)
+
+# Wiki headings
 
 This section assumes that the wiki has been cloned to the local computer and is being edited there.
 
@@ -50,7 +52,9 @@ On GitHub,
 
 -   The remaining headers come from headers embedded in the .qmd document. For example, `# Wiki headers`.
 
-## Creating new Wiki pages
+[Top](#top)
+
+# Creating new Wiki pages
 
 1.  We typically want to create new pages as .md files. However, if you need rendered code to appear on your wiki page, which is actually pretty rare, then create the wiki page using a .qmd document. All that needs to be in the yaml header at the top of the .qmd file is `format: gfm`. You should also add this comment to line 5 of the .qmd document: `<!-- This .md file is generated from a .qmd of the same name. Please edit that file -->`.
 
@@ -66,7 +70,11 @@ On GitHub,
 
 4.  If using a .qmd document, click `Render` to generate the .md files that will actually appear on the wiki.
 
-## Table of contents
+5.  If the page is long, it can be helpful to add a quick link to the top of the page at the end of each section `[Top](#top)`.
+
+[Top](#top)
+
+# Table of contents
 
 I think I should call these sections `Page contents` instead `Table of contents`. The sidebar is already the main table of contents. 
 
@@ -84,7 +92,9 @@ Here is what the markdown for the `Page contents` section of this page looked li
 -   [Footers](#footers)
 ```
 
-## Sidebars
+[Top](#top)
+
+# Sidebars
 
 We can create a customized table of contents as a sidebar. Do not use a .qmd file to create the sidebar. Instead, use a specific file called `_Sidebar.md`. Here is an example of what the `_Sidebar.md` file from the [R4Epi wiki](https://github.com/brad-cannell/r4epi/wiki) looks like.
 
@@ -111,7 +121,9 @@ We can create a customized table of contents as a sidebar. Do not use a .qmd fil
 
 You can also look at the `_sidebar.md` file for this wiki.
 
-## Footers
+[Top](#top)
+
+# Footers
 
 We can create a customized footer. Do not use a .qmd file to create the footer. Instead, use a specific file called `_Footer.md`. Here is an example of what the `_Footer.md` file from the [R4Epi wiki](https://github.com/brad-cannell/r4epi/wiki) looks like.
 
