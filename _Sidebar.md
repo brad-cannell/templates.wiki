@@ -7,3 +7,4 @@
 ## Templates
 
 * [[Wiki Template]]   
+* [[R Package Templates]]
