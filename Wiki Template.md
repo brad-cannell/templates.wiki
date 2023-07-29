@@ -132,3 +132,5 @@ We can create a customized footer. Do not use a .qmd file to create the footer. 
 ```
 
 You can also look at the `_Footer.md` file for this wiki.
+
+[Top](#top)
