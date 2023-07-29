@@ -77,6 +77,7 @@ On GitHub,
     - NOTE: We don’t *have* to use .qmd files. We can just create .md
       files directly. The reasons I use them are: 1) to practice using
       .qmd files and 2) in case I do need generated R output.
+    -   **Update**: I don't recommend using .qmd files most of the time anymore. Primarily because doing so makes it difficult (impossible?) to update a wiki page directly in GitHub and then pull the changes down to my local machine. Instead, I suggest using .md files as often as possible and using .qmd files only when you need rendered code, which is rare in the wiki.
 
 3.  Create a `Page contents` section at the top of the page. Link to
     sections on the page using this syntax:
