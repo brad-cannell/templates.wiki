@@ -10,6 +10,24 @@ This is a little bit of a "how to" guide for making Wikis on GitHub.
 -   [Sidebars](#sidebars)
 -   [Footers](#footers)
 
+# Quick start
+
+Here is some code you can copy and paste to quickly create a wiki page. This assumes that you have opened a new text file in RStudio and will save it as a .md file with the name you want to appear in the sidebar.
+
+``` markdown
+A quick overview of what this page is about.
+
+# Page contents
+
+-   [Section 1](#section-1)
+
+# Section 1
+
+Some content
+
+[Top](#top)
+```
+
 # Example wikis
 
 -   [R4Epi wiki](https://github.com/brad-cannell/r4epi/wiki)
