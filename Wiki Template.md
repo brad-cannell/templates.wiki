@@ -6,12 +6,14 @@ This is a little bit of a "how to" guide for making Wikis on GitHub.
 -   [Cloning the wiki locally](#cloning-the-wiki-locally)
 -   [Wiki headings](#wiki-headings)
 -   [Creating new wiki pages](#creating-new-Wiki-pages)
+-   [Sidebars](#sidebars)
+-   [Footers](#footers)
 
-## Example wikis {#example-wikis}
+## Example wikis
 
 -   [R4Epi wiki](https://github.com/brad-cannell/r4epi/wiki)
 
-## Cloning the wiki locally {#cloning-the-wiki-locally}
+## Cloning the wiki locally
 
 If we don't *need* to clone the wiki locally, then it we may not want to. Cloning it locally does give you some added functionality (e.g., more control over the sidebar, easier to add graphics, easier to track versions), but that additional functionality comes with some additional overhead to maintain (i.e., commit, push, pull).
 
@@ -35,7 +37,7 @@ To clone the wiki locally
 
     5.  Create a new R Project from an existing directory. It isn't necessary to make it an R Project, but I think that makes it easier to work with and it doesn't hurt anything.
 
-## Wiki headings {#wiki-headings}
+## Wiki headings
 
 This section assumes that the wiki has been cloned to the local computer and is being edited there.
 
@@ -47,7 +49,7 @@ On GitHub,
 
 -   The remaining headers come from headers embedded in the .qmd document. For example, `# Wiki headers`.
 
-## Creating new Wiki pages {#creating-new-wiki-pages}
+## Creating new Wiki pages
 
 1.  After cloning
 
