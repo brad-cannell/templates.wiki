@@ -6,6 +6,7 @@ This is a little bit of a "how to" guide for making Wikis on GitHub.
 -   [Cloning the wiki locally](#cloning-the-wiki-locally)
 -   [Wiki headings](#wiki-headings)
 -   [Creating new wiki pages](#creating-new-Wiki-pages)
+-   [Table of contents](#table-of-contents)
 -   [Sidebars](#sidebars)
 -   [Footers](#footers)
 
@@ -51,19 +52,37 @@ On GitHub,
 
 ## Creating new Wiki pages
 
-1.  After cloning
-
-2.  We typically want to create new pages as .md files. However, if you need rendered code to appear on your wiki page, which is actually pretty rare, then create the wiki page using a .qmd document. All that needs to be in the yaml header at the top of the .qmd file is `format: gfm`. You should also add this comment to line 5 of the .qmd document: `<!-- This .md file is generated from a .qmd of the same name. Please edit that file -->`.
+1.  We typically want to create new pages as .md files. However, if you need rendered code to appear on your wiki page, which is actually pretty rare, then create the wiki page using a .qmd document. All that needs to be in the yaml header at the top of the .qmd file is `format: gfm`. You should also add this comment to line 5 of the .qmd document: `<!-- This .md file is generated from a .qmd of the same name. Please edit that file -->`.
 
     -   Remember that the .md file name is what will appear in the sidebar table of contents and as the title at the top of the page.
 
     -   The primary reason I don't recommend using .qmd files most of the time is that doing so makes it difficult (impossible?) to update a wiki page directly in GitHub and then pull the changes down to my local machine. However, making changes that way can be really useful and expedient sometimes.
+    
+    -   You can still use the visual editor in RStudio when working with .md files.
 
-3.  Create a `Page contents` section at the top of the page. Link to sections on the page using this syntax: `* What is contained in this wiki?` .
+2.  Create a `Page contents` section at the top of the page. Link to sections on the page using this syntax: `* What is contained in this wiki?` .
 
-4.  Create sections using markdown headings like normal. Start with level-one headings.
+3.  Create sections using markdown headings like normal. Start with level-one headings.
 
-5.  Click `Render` to generate the .md files that will actually appear on the wiki.
+4.  If using a .qmd document, click `Render` to generate the .md files that will actually appear on the wiki.
+
+## Table of contents
+
+I think I should call these sections `Page contents` instead `Table of contents`. The sidebar is already the main table of contents. 
+
+Here is what the markdown for the `Page contents` section of this page looked like at the time of this writing:
+
+``` markdown
+## Page contents
+
+-   [Example wikis](#example-wikis)
+-   [Cloning the wiki locally](#cloning-the-wiki-locally)
+-   [Wiki headings](#wiki-headings)
+-   [Creating new wiki pages](#creating-new-Wiki-pages)
+-   [Table of contents](#table-of-contents)
+-   [Sidebars](#sidebars)
+-   [Footers](#footers)
+```
 
 ## Sidebars
 
