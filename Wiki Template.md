@@ -90,7 +90,7 @@ On GitHub,
 
 5.  If the page is long, it can be helpful to add a quick link to the top of the page at the end of each section `[Top](#top)`.
 
-6.  After creating a new page, dont' for get to explicitly add it to the `_sidebar`.
+6.  After creating a new page, don't for get to explicitly add it to the `_sidebar`.
 
 [Top](#top)
 
