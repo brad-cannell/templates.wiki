@@ -28,9 +28,13 @@ Some content
 [Top](#top)
 ```
 
+[Top](#top)
+
 # Example wikis
 
 -   [R4Epi wiki](https://github.com/brad-cannell/r4epi/wiki)
+
+[Top](#top)
 
 # Cloning the wiki locally
 
@@ -66,7 +70,7 @@ On GitHub,
 
 -   The first header displayed (e.g., "Home") comes from the .qmd/.md file name (e.g., `Home.qmd`).
 
--   The second header displayed (e.g., "Welcome to the Test Quarto Book wiki!") comes from title in the yaml header of the the .qmd file name. For example, `title: "Welcome to the Test Quarto Book wiki!"`.
+-   The second header displayed (e.g., "Welcome to the Test Quarto Book wiki!") comes from title in the yaml header of the the .qmd file name. For example, `title: "Welcome to the Test Quarto Book wiki!"`. **Often, we won't want to add a title to the Quarto file. It isn't required and it creates a weird "second" page title.**
 
 -   The remaining headers come from headers embedded in the .qmd document. For example, `# Wiki headers`.
 
@@ -101,7 +105,7 @@ I think I should call these sections `Page contents` instead `Table of contents`
 Here is what the markdown for the `Page contents` section of this page looked like at the time of this writing:
 
 ``` markdown
-## Page contents
+# Page contents
 
 -   [Example wikis](#example-wikis)
 -   [Cloning the wiki locally](#cloning-the-wiki-locally)
