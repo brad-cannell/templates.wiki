@@ -169,10 +169,10 @@ Here are some notes creating links in the wiki.
 You can use normal markdown syntax to create external links (e.g., to websites).
 
 ```{markdown}
-Here is a link to [R for Epidemiology](https://www.r4epi.com/)
+Here is a link to [R for Epidemiology](https://www.r4epi.com)
 ```
 
-Here is a link to [R for Epidemiology](www.r4epi.com)
+Here is a link to [R for Epidemiology](https://www.r4epi.com)
 
 ## Section links
 
