@@ -176,12 +176,43 @@ Here is a link to [R for Epidemiology](https://www.r4epi.com)
 
 ## Section links
 
+You can link to a section header within a page using the following syntax.
+
+```{markdown}
+[Displayed text](#section-header-name)
+```
+
+For example, you can link to the `Wiki headings` section of this page like this. 
+
+```{markdown}
+[link to the wiki headings section](#wiki-headings)
+```
+
+[link to the wiki headings section](#wiki-headings)
+
+When using the above syntax, start with the pound symbol, use every word in the section header, each word must start with a lowercase letter, and each word must be separated with a dash.
+
+Alternatively, you can add a section id behind the section name and use it to create a link. For example, we could write the `Wiki headings` section header like this.
+
+```{markdown}
+# Wiki headings {#wiki}
+```
+
+And then link to it like this.
+
+
+```{markdown}
+[link to the wiki headings section](#wiki)
+```
+
 ## Wiki page links
 
-In the sidebar, you can create links using this syntax.
+In the sidebar, you can create links to pages within the wiki using this syntax.
 
 ```{markdown}
 [[Home]]
 ```
+
+[[Home]]
 
 [Top](#top)
