@@ -161,6 +161,22 @@ You can also look at the `_Footer.md` file for this wiki.
 
 # Links
 
+Here are some notes creating links in the wiki.
+
+## External links
+
+You can use normal markdown syntax to create external links (e.g., to websites).
+
+```{markdown}
+Here is a link to [R for Epidemiology](www.r4epi.com)
+```
+
+Here is a link to [R for Epidemiology](www.r4epi.com)
+
+## Section links
+
+## Wiki page links
+
 In the sidebar, you can create links using this syntax.
 
 ```{markdown}
