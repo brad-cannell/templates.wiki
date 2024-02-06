@@ -9,6 +9,7 @@ This is a little bit of a "how to" guide for making Wikis on GitHub.
 -   [Table of contents](#table-of-contents)
 -   [Sidebars](#sidebars)
 -   [Footers](#footers)
+-   [Links](#links)
 
 # Quick start
 
@@ -168,7 +169,7 @@ Here are some notes creating links in the wiki.
 You can use normal markdown syntax to create external links (e.g., to websites).
 
 ```{markdown}
-Here is a link to [R for Epidemiology](www.r4epi.com)
+Here is a link to [R for Epidemiology](https://www.r4epi.com/)
 ```
 
 Here is a link to [R for Epidemiology](www.r4epi.com)
