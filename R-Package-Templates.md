@@ -50,7 +50,7 @@ Here is a template for issue labels, descriptions, and colors.
 | help wanted      | We'd love your help!                                                           | #008672 |                                                                       |
 | quick            | These tasks may not be the most critical, but they should all be pretty quick. | #e4e669 | Potentially good for triage. Let's get these knocked out and move on. |
 | question         | General questions - not an issue/task                                          | #d876e3 |                                                                       |
-| next             | Consider for next release                                                      | #ffffff | I'm not sure I want to keep this one. Going with it for now.          |
+| future           | Things to consider in the future                                               | #7057ff | I'm not sure I want to keep this one. Going with it for now.          |
 
 **2023-08-01**: I'm completing this in a little bit of a hurry, so I can't document this as well as I'd like.
 
