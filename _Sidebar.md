@@ -8,4 +8,7 @@
 
 * [[Wiki Template]]   
 * [[R Package Template]]
+* [[Research Projects Template]]
+* [[Course Template]]
 * [[Website Template]]
+* [[Book Template]]
