@@ -9,6 +9,7 @@ This is a little bit of a "how to" guide for making Wikis on GitHub.
 -   [Table of contents](#table-of-contents)
 -   [Sidebars](#sidebars)
 -   [Footers](#footers)
+-   [Links](#links)
 
 # Quick start
 
@@ -156,5 +157,64 @@ We can create a customized footer. Do not use a .qmd file to create the footer. 
 ```
 
 You can also look at the `_Footer.md` file for this wiki.
+
+[Top](#top)
+
+# Links
+
+Here are some notes creating links in the wiki.
+
+## External links
+
+You can use normal markdown syntax to create external links (e.g., to websites).
+
+```{markdown}
+Here is a link to [R for Epidemiology](https://www.r4epi.com)
+```
+
+Here is a link to [R for Epidemiology](https://www.r4epi.com)
+
+## Section links
+
+You can link to a section header within a page using the following syntax.
+
+```{markdown}
+[Displayed text](#section-header-name)
+```
+
+When using the above syntax, start with the pound symbol, use every word in the section header, each word must start with a lowercase letter, and each word must be separated with a dash.
+
+Alternatively, you can add a section id behind the section name and use it to create a link. For example, we could write the `My file structure` section header like this.
+
+```{markdown}
+# My file structure {#files}
+```
+
+And then link to it like this.
+
+
+```{markdown}
+[link to the file structure section](#files)
+```
+
+## Wiki page links
+
+In the sidebar, you can create links to pages within the wiki using this syntax. 
+
+```{markdown}
+[[Home]]
+```
+
+It also works within a wiki page. For example:
+
+[[Home]]
+
+To add a link to another wiki page using descriptive text, use this syntax.
+
+```{markdown}
+[[Link to the home page|Home]]
+```
+
+[[Link to the home page|Home]]
 
 [Top](#top)
