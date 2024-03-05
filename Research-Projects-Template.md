@@ -18,7 +18,7 @@ Here is a template for issue labels, descriptions, and colors.
 | future           | Things to consider in the future                                               | #7057ff | I'm not sure I want to keep this one. Going with it for now.          |
 | good first issue | Good for newcomers                                                             | #7057ff |                                                                       |
 | help wanted      | We'd love your help!                                                           | #008672 |                                                                       |
-| Review           | Something needs to be reviewed by the person this task is assigned to          | #8b0000 | Typically, I will be the one who needs to review.                     |
+| review           | Something needs to be reviewed by the person this task is assigned to          | #8b0000 | Typically, I will be the one who needs to review.                     |
 | revise content   | There is a new/better way to do something                                      | #98D4BA |                               
                                          |
 | question         | General questions - not an issue/task                                          | #d876e3 | Refer to post on the discussion board.                                |
