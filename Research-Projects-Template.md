@@ -8,7 +8,7 @@ Here is a template for issue labels, descriptions, and colors.
 
 | Label            | Description                                                                    | Color   | Additional Notes                                                      |
 |------------------|--------------------------------------------------------------------------------|---------|-----------------------------------------------------------------------|
-| analysis.        | An analysis that needs to be done                                              | #a2eeef |                                                                       |
+| analysis         | An analysis that needs to be done                                              | #a2eeef |                                                                       |
 | bug              | Something isn't working                                                        | #d73a4a |                                                                       |
 | data wrangling   | A data wrangling task                                                          | #000000 |                                                                       |
 | documentation    | Improvements or additions to the documentation                                 | #0075ca | Hex sticker, add `pkgdown`, update README.                            |
