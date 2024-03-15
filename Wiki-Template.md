@@ -182,9 +182,9 @@ You can link to a section header within a page using the following syntax.
 [Displayed text](#section-header-name)
 ```
 
-When using the above syntax, start with the pound symbol, use every word in the section header, each word must start with a lowercase letter, and each word must be separated with a dash.
+When using the above syntax, start with the pound symbol, use every word in the section header, each word must start with a lowercase letter, and each word must be separated with a dash. If there are punctuation symbols in the section header, just ignore them in the link.
 
-Alternatively, you can add a section id behind the section name and use it to create a link. For example, we could write the `My file structure` section header like this.
+**NOTE: THIS METHOD DOESN'T WORK. Just leaving it for posterity.** Alternatively, you can add a section id behind the section name and use it to create a link. For example, we could write the `My file structure` section header like this.
 
 ```{markdown}
 # My file structure {#files}
