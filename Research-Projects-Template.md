@@ -8,7 +8,7 @@ This page contains information intended to improve the efficiency of creating ne
 
 ## Issue labels
 
-Here is a template for issue labels, descriptions, and colors.
+Here is a template for issue labels, descriptions, and colors. Make sure to keep this table synchronized with the issue labels in the [template_research_project repository](https://github.com/brad-cannell/template_research_project/labels).
 
 | Label            | Description                                                                    | Color   | Additional Notes                                                      |
 |------------------|--------------------------------------------------------------------------------|---------|-----------------------------------------------------------------------|
