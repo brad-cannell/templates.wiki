@@ -1,4 +1,8 @@
-Create a little template page for research projects. 
+This page contains information intended to improve the efficiency of creating new repositories and project boards for research projects.
+
+- [Instructions for creating repository templates](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-template-repository)
+- [Link to the research project repository template](https://github.com/brad-cannell/template_research_project)
+- [Link to project board templates](https://github.com/orgs/brad-cannell/projects?query=is%3Aopen+is%3Atemplate)
 
 # Issues
 
