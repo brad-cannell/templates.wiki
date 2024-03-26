@@ -21,7 +21,7 @@ Here is a template for issue labels, descriptions, and colors.
 | feedback         | Feedback from the public                                                       | #008672 |                                                                       |
 | future           | Things to consider in the future                                               | #7057ff | I'm not sure I want to keep this one. Going with it for now.          |
 | good first issue | Good for newcomers                                                             | #7057ff |                                                                       |
-| help wanted      | We'd love your help!                                                           | #008672 |                                                                       |
+| help wanted      | Could use some help with this issue                                            | #008672 |                                                                       |
 | question         | General questions - not an issue/task                                          | #d876e3 | Refer to post on the discussion board.                                |
 | quick            | These tasks may not be the most critical, but they should all be pretty quick. | #e4e669 | Potentially good for triage. Let's get these knocked out and move on. |
 | review           | Something needs to be reviewed by the person this task is assigned to          | #8b0000 | Typically, I will be the one who needs to review.                     |
