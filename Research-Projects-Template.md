@@ -23,7 +23,7 @@ Here is a template for issue labels, descriptions, and colors.
 | good first issue | Good for newcomers                                                             | #7057ff |                                                                       |
 | help wanted      | Could use some help with this issue                                            | #008672 |                                                                       |
 | question         | General questions - not an issue/task                                          | #d876e3 | Refer to post on the discussion board.                                |
-| quick            | These tasks may not be the most critical, but they should all be pretty quick. | #e4e669 | Potentially good for triage. Let's get these knocked out and move on. |
+| quick            | These tasks may not be the most critical, but they should all be pretty quick  | #e4e669 | Potentially good for triage. Let's get these knocked out and move on. |
 | review           | Something needs to be reviewed by the person this task is assigned to          | #8b0000 | Typically, I will be the one who needs to review.                     |
 | revise content   | There is a new/better way to do something                                      | #98D4BA |                                                                       |
 
