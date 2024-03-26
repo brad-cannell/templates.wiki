@@ -17,7 +17,7 @@ Here is a template for issue labels, descriptions, and colors.
 | data wrangling   | A data wrangling task                                                          | #000000 |                                                                       |
 | documentation    | Improvements or additions to the documentation                                 | #0075ca | Hex sticker, add `pkgdown`, update README.                            |
 | duplicate        | This issue or pull request already exists                                      | #cfd3d7 |                                                                       |
-| enhancement      | New feature or functionality                                                   | #a2eeef |                                                                       |
+| enhancement      | New technological (as opposed to content) feature or request                   | #a2eeef |                                                                       |
 | feedback         | Feedback from the public                                                       | #008672 |                                                                       |
 | future           | Things to consider in the future                                               | #7057ff | I'm not sure I want to keep this one. Going with it for now.          |
 | good first issue | Good for newcomers                                                             | #7057ff |                                                                       |
